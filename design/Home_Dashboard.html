@@ -1,0 +1,364 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Home Dashboard — Spendly</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="e4c2b3ac16d3509a===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'warning': '#9A5B00',
+        'on-warning': '#FFFFFF',
+        'warning-container': '#FFDEA8',
+        'on-warning-container': '#321B00',
+        'light-primary': '#005F49',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#0D7A5F',
+        'light-on-primary-container': '#A8FFDF',
+        'light-secondary': '#446558',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#C6EBDA',
+        'light-on-secondary-container': '#4A6B5E',
+        'light-tertiary': '#873D33',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#A55449',
+        'light-on-tertiary-container': '#FFE9E5',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#F6FAF6',
+        'light-on-background': '#181D1A',
+        'light-surface': '#F6FAF6',
+        'light-surface-dim': '#D7DBD7',
+        'light-surface-bright': '#F6FAF6',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F0F5F0',
+        'light-surface-container': '#EBEFEB',
+        'light-surface-container-high': '#E5E9E5',
+        'light-surface-container-highest': '#DFE4DF',
+        'light-on-surface': '#181D1A',
+        'light-surface-variant': '#D9E5DE',
+        'light-on-surface-variant': '#3E4944',
+        'light-outline': '#6E7A74',
+        'light-outline-variant': '#BDC9C2',
+        'light-inverse-surface': '#2D312F',
+        'light-inverse-on-surface': '#EEF2EE',
+        'light-inverse-primary': '#7CD8B8',
+        'light-shadow': '#000000',
+        'light-scrim': '#000000',
+        'dark-primary': '#7CD8B8',
+        'dark-on-primary': '#00382A',
+        'dark-primary-container': '#0D7A5F',
+        'dark-on-primary-container': '#A8FFDF',
+        'dark-secondary': '#ABCEBF',
+        'dark-on-secondary': '#15362B',
+        'dark-secondary-container': '#2F4F43',
+        'dark-on-secondary-container': '#9DC0B1',
+        'dark-tertiary': '#FFB4A9',
+        'dark-on-tertiary': '#5A1B14',
+        'dark-tertiary-container': '#A55449',
+        'dark-on-tertiary-container': '#FFE9E5',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#101412',
+        'dark-on-background': '#DFE4DF',
+        'dark-surface': '#101412',
+        'dark-surface-dim': '#101412',
+        'dark-surface-bright': '#353A38',
+        'dark-surface-container-lowest': '#0A0F0D',
+        'dark-surface-container-low': '#181D1A',
+        'dark-surface-container': '#1C211E',
+        'dark-surface-container-high': '#262B29',
+        'dark-surface-container-highest': '#313633',
+        'dark-on-surface': '#DFE4DF',
+        'dark-surface-variant': '#3E4944',
+        'dark-on-surface-variant': '#BDC9C2',
+        'dark-outline': '#88938D',
+        'dark-outline-variant': '#3E4944',
+        'dark-inverse-surface': '#DFE4DF',
+        'dark-inverse-on-surface': '#2D312F',
+        'dark-inverse-primary': '#006C53',
+        'dark-shadow': '#000000',
+        'dark-scrim': '#000000',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '10px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '12px',
+        'gutter-lg': '16px',
+        'gutter-xl': '24px',
+        'section': '32px',
+        'page-margin': '16px',
+      },
+      fontFamily: {
+        'display': ['"Mulish"', 'sans-serif'],
+        'headline': ['"Mulish"', 'sans-serif'],
+        'title': ['"Instrument Sans"', 'sans-serif'],
+        'body': ['"Instrument Sans"', 'sans-serif'],
+        'label': ['"Instrument Sans"', 'sans-serif'],
+        'mono': ['"Spline Sans Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['40px', { lineHeight: '48px', letterSpacing: '-0.75px', fontWeight: '800' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.5px', fontWeight: '800' }],
+        'headline-lg': ['28px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-md': ['22px', { lineHeight: '28px', letterSpacing: '-0.15px', fontWeight: '700' }],
+        'title-lg': ['18px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '0.3px', fontWeight: '600' }],
+        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '100ms',
+        'surface-enter': '220ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&amp;family=Mulish:wght@600;700;800&amp;family=Spline+Sans+Mono:wght@400;500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }</style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased">
+  <div class="min-h-screen max-w-[390px] mx-auto flex flex-col bg-light-surface pb-24">
+    <!-- App Shell Header -->
+    <header class="sticky top-0 z-20 bg-light-surface/95 border-b border-light-outline-variant/60 px-page-margin py-gutter-md flex items-center justify-between gap-gutter-sm">
+      <div class="flex items-center gap-gutter-sm">
+        <div class="w-8 h-8 rounded-md bg-light-primary text-light-on-primary flex items-center justify-center">
+          <span class="material-symbols-outlined text-[18px]" aria-hidden="true">account_balance_wallet</span>
+        </div>
+        <span class="font-headline text-title-lg text-light-on-surface" data-design-text-token="title-lg">Spendly</span>
+      </div>
+      <div class="inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-xs rounded-full bg-light-surface-container-lowest border border-light-outline-variant text-light-on-surface-variant">
+        <span class="material-symbols-outlined text-[16px] text-light-primary" aria-hidden="true">calendar_month</span>
+        <span class="font-label text-label-md tabular-nums" data-design-text-token="label-md">Dec 2026</span>
+      </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="flex-1 px-page-margin pt-gutter-lg flex flex-col gap-gutter-lg">
+      <!-- Total Balance & Monthly Budget Hero Card -->
+      <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="bg-light-primary text-light-on-primary rounded-xl p-gutter-xl flex flex-col gap-gutter-lg">
+        <div class="flex items-start justify-between gap-gutter-sm">
+          <div class="flex flex-col gap-gutter-xs">
+            <span class="font-label text-label-md text-light-on-primary-container" data-design-text-token="label-md">Total balance</span>
+            <h1 class="font-headline text-display-lg-mobile tabular-nums text-light-on-primary" data-design-text-token="display-lg-mobile">$4,820.50</h1>
+          </div>
+          <a href="../add-expense/AddExpense.html" aria-label="Add expense" class="inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-sm rounded-full bg-light-on-primary text-light-primary font-label text-label-md transition-colors duration-state-change ease-state-change hover:bg-light-surface-container-low">
+            <span class="material-symbols-outlined text-[16px]" aria-hidden="true">add</span>
+            <span data-design-text-token="label-md">Add</span>
+          </a>
+        </div>
+
+        <!-- Monthly Spending & Remaining Budget Split -->
+        <div class="grid grid-cols-2 gap-gutter-md pt-gutter-md border-t border-light-on-primary/20">
+          <div class="flex flex-col gap-gutter-xs">
+            <span class="font-body text-body-sm text-light-on-primary-container" data-design-text-token="body-sm">Monthly spending</span>
+            <span class="font-headline text-title-lg tabular-nums text-light-on-primary" data-design-text-token="title-lg">$1,557.50</span>
+          </div>
+          <div class="flex flex-col gap-gutter-xs">
+            <span class="font-body text-body-sm text-light-on-primary-container" data-design-text-token="body-sm">Remaining budget</span>
+            <span class="font-headline text-title-lg tabular-nums text-light-on-primary" data-design-text-token="title-lg">$842.50</span>
+          </div>
+        </div>
+
+        <!-- Budget Progress Bar -->
+        <div class="flex flex-col gap-gutter-xs">
+          <div class="flex items-center justify-between gap-gutter-sm">
+            <span class="font-body text-body-sm text-light-on-primary-container tabular-nums" data-design-text-token="body-sm">64.9% of $2,400.00 budget</span>
+            <span class="font-label text-label-sm text-light-on-primary tabular-nums" data-design-text-token="label-sm">On track</span>
+          </div>
+          <div class="w-full h-2 rounded-full bg-light-on-primary/20 overflow-hidden" role="progressbar" aria-valuenow="65" aria-valuemin="0" aria-valuemax="100" aria-label="Monthly budget used">
+            <div class="h-full rounded-full bg-light-on-primary-container w-[65%]"></div>
+          </div>
+        </div>
+      </article>
+
+      <!-- Simple 7-Day Spending Chart Card -->
+      <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="bg-light-surface-container-lowest border border-light-outline-variant rounded-lg p-gutter-lg flex flex-col gap-gutter-md">
+        <header class="flex items-center justify-between gap-gutter-sm">
+          <div>
+            <h2 class="font-headline text-title-lg text-light-on-surface" data-design-text-token="title-lg">Weekly spending</h2>
+            <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Nov 25 – Dec 1</p>
+          </div>
+          <div class="text-right">
+            <span class="font-headline text-title-lg tabular-nums text-light-on-surface" data-design-text-token="title-lg">$312.40</span>
+            <p class="font-body text-body-sm text-light-primary tabular-nums" data-design-text-token="body-sm">-8.4% vs last wk</p>
+          </div>
+        </header>
+
+        <!-- 7-Day Bar Chart -->
+        <div class="grid grid-cols-7 gap-gutter-sm items-end pt-gutter-sm" role="img" aria-label="Daily spending bar chart from Wednesday to Tuesday">
+          <div class="flex flex-col items-center gap-gutter-xs">
+            <div class="w-full h-24 flex items-end justify-center">
+              <div class="w-6 rounded-t-sm bg-light-secondary-container h-10"></div>
+            </div>
+            <span class="font-label text-label-sm text-light-outline" data-design-text-token="label-sm">Wed</span>
+          </div>
+          <div class="flex flex-col items-center gap-gutter-xs">
+            <div class="w-full h-24 flex items-end justify-center">
+              <div class="w-6 rounded-t-sm bg-light-secondary-container h-14"></div>
+            </div>
+            <span class="font-label text-label-sm text-light-outline" data-design-text-token="label-sm">Thu</span>
+          </div>
+          <div class="flex flex-col items-center gap-gutter-xs">
+            <div class="w-full h-24 flex items-end justify-center">
+              <div class="w-6 rounded-t-sm bg-light-secondary-container h-8"></div>
+            </div>
+            <span class="font-label text-label-sm text-light-outline" data-design-text-token="label-sm">Fri</span>
+          </div>
+          <div class="flex flex-col items-center gap-gutter-xs">
+            <div class="w-full h-24 flex items-end justify-center">
+              <div class="w-6 rounded-t-sm bg-light-tertiary h-20"></div>
+            </div>
+            <span class="font-label text-label-sm text-light-on-surface" data-design-text-token="label-sm">Sat</span>
+          </div>
+          <div class="flex flex-col items-center gap-gutter-xs">
+            <div class="w-full h-24 flex items-end justify-center">
+              <div class="w-6 rounded-t-sm bg-light-secondary-container h-12"></div>
+            </div>
+            <span class="font-label text-label-sm text-light-outline" data-design-text-token="label-sm">Sun</span>
+          </div>
+          <div class="flex flex-col items-center gap-gutter-xs">
+            <div class="w-full h-24 flex items-end justify-center">
+              <div class="w-6 rounded-t-sm bg-light-secondary-container h-9"></div>
+            </div>
+            <span class="font-label text-label-sm text-light-outline" data-design-text-token="label-sm">Mon</span>
+          </div>
+          <div class="flex flex-col items-center gap-gutter-xs">
+            <div class="w-full h-24 flex items-end justify-center">
+              <div class="w-6 rounded-t-sm bg-light-primary h-16"></div>
+            </div>
+            <span class="font-label text-label-sm text-light-primary" data-design-text-token="label-sm">Tue</span>
+          </div>
+        </div>
+      </article>
+
+      <!-- Recent Expenses Section -->
+      <section class="flex flex-col gap-gutter-sm">
+        <div class="flex items-center justify-between gap-gutter-sm">
+          <h2 class="font-headline text-title-lg text-light-on-surface" data-design-text-token="title-lg">Recent expenses</h2>
+          <a href="../expenses/Expenses.html" data-component-id="button-tertiary" data-component-type="button" data-component-variant="tertiary" class="inline-flex items-center gap-gutter-xs px-gutter-sm py-gutter-xs rounded-full text-light-primary font-label text-label-md hover:bg-light-surface-container">
+            <span data-design-text-token="label-md">View all</span>
+          </a>
+        </div>
+
+        <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="bg-light-surface-container-lowest border border-light-outline-variant rounded-lg divide-y divide-light-outline-variant/60">
+          <!-- Row 1 -->
+          <div class="px-gutter-lg py-gutter-md flex items-center justify-between gap-gutter-md">
+            <div class="flex items-center gap-gutter-md min-w-0">
+              <div class="w-10 h-10 rounded-md bg-light-secondary-container text-light-on-secondary-container flex items-center justify-center shrink-0">
+                <span class="material-symbols-outlined text-[20px]" aria-hidden="true">shopping_cart</span>
+              </div>
+              <div class="min-w-0">
+                <p class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">Whole Foods Market</p>
+                <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Groceries · Today</p>
+              </div>
+            </div>
+            <span class="font-title text-title-md tabular-nums text-light-on-surface shrink-0" data-design-text-token="title-md">-$64.20</span>
+          </div>
+
+          <!-- Row 2 -->
+          <div class="px-gutter-lg py-gutter-md flex items-center justify-between gap-gutter-md">
+            <div class="flex items-center gap-gutter-md min-w-0">
+              <div class="w-10 h-10 rounded-md bg-light-tertiary-container/20 text-light-tertiary flex items-center justify-center shrink-0">
+                <span class="material-symbols-outlined text-[20px]" aria-hidden="true">local_cafe</span>
+              </div>
+              <div class="min-w-0">
+                <p class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">Blue Bottle Coffee</p>
+                <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Food &amp; Dining · Today</p>
+              </div>
+            </div>
+            <span class="font-title text-title-md tabular-nums text-light-on-surface shrink-0" data-design-text-token="title-md">-$6.75</span>
+          </div>
+
+          <!-- Row 3 -->
+          <div class="px-gutter-lg py-gutter-md flex items-center justify-between gap-gutter-md">
+            <div class="flex items-center gap-gutter-md min-w-0">
+              <div class="w-10 h-10 rounded-md bg-light-surface-container text-light-on-surface-variant flex items-center justify-center shrink-0">
+                <span class="material-symbols-outlined text-[20px]" aria-hidden="true">directions_car</span>
+              </div>
+              <div class="min-w-0">
+                <p class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">Uber Ride</p>
+                <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Transport · Yesterday</p>
+              </div>
+            </div>
+            <span class="font-title text-title-md tabular-nums text-light-on-surface shrink-0" data-design-text-token="title-md">-$18.40</span>
+          </div>
+
+          <!-- Row 4 -->
+          <div class="px-gutter-lg py-gutter-md flex items-center justify-between gap-gutter-md">
+            <div class="flex items-center gap-gutter-md min-w-0">
+              <div class="w-10 h-10 rounded-md bg-light-tertiary-container/20 text-light-tertiary flex items-center justify-center shrink-0">
+                <span class="material-symbols-outlined text-[20px]" aria-hidden="true">restaurant</span>
+              </div>
+              <div class="min-w-0">
+                <p class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">Sweetgreen</p>
+                <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Food &amp; Dining · Yesterday</p>
+              </div>
+            </div>
+            <span class="font-title text-title-md tabular-nums text-light-on-surface shrink-0" data-design-text-token="title-md">-$16.95</span>
+          </div>
+        </article>
+      </section>
+    </main>
+
+    <!-- Bottom Navigation -->
+    <nav aria-label="Primary navigation" class="fixed bottom-0 left-0 right-0 z-30 max-w-[390px] mx-auto bg-light-surface-container-lowest border-t border-light-outline-variant px-gutter-lg py-gutter-sm">
+      <div class="grid grid-cols-4 items-center gap-gutter-xs">
+        <a href="../home-dashboard/HomeDashboard.html" aria-current="page" class="flex flex-col items-center gap-gutter-xs py-gutter-xs text-light-primary">
+          <span class="material-symbols-outlined text-[22px]" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">home</span>
+          <span class="font-label text-label-sm" data-design-text-token="label-sm">Home</span>
+        </a>
+        <a href="../expenses/Expenses.html" class="flex flex-col items-center gap-gutter-xs py-gutter-xs text-light-on-surface-variant hover:text-light-on-surface">
+          <span class="material-symbols-outlined text-[22px]" aria-hidden="true">receipt_long</span>
+          <span class="font-label text-label-sm" data-design-text-token="label-sm">Expenses</span>
+        </a>
+        <a href="../add-expense/AddExpense.html" class="flex flex-col items-center gap-gutter-xs py-gutter-xs text-light-primary">
+          <span class="w-10 h-8 rounded-full bg-light-primary text-light-on-primary inline-flex items-center justify-center">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">add</span>
+          </span>
+          <span class="font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">Add</span>
+        </a>
+        <a href="../statistics/Statistics.html" class="flex flex-col items-center gap-gutter-xs py-gutter-xs text-light-on-surface-variant hover:text-light-on-surface">
+          <span class="material-symbols-outlined text-[22px]" aria-hidden="true">bar_chart</span>
+          <span class="font-label text-label-sm" data-design-text-token="label-sm">Statistics</span>
+        </a>
+      </div>
+    </nav>
+  </div>
+
+
+</body></html>

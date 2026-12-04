@@ -1,0 +1,6 @@
+{
+  "name": "Spendly",
+  "description": "Personal expense tracker and monthly budget dashboard.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
